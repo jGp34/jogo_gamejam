@@ -2,6 +2,8 @@
 
 Um jogo de plataforma 2D criado durante uma maratona de desenvolvimento de jogos da UFRGS, inspirado em *Castlevania: Symphony of the Night*. Guie a freira por 8 fases cheias de monstros e espinhos, colete as relíquias escondidas e chegue ao portal de cada fase.
 
+> **Nota:** este projeto é um fork do mesmo jogo apresentado na gamejam da UFRGS, reescrito em Python.
+
 ![Captura de tela do jogo](screenshots/fst.png)
 
 ## Objetivo
