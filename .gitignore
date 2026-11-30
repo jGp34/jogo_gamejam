@@ -1,0 +1,11 @@
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Saves gerados pelo jogo
+save*.txt
+
+# Arquivo original do projeto
+projeto.zip
