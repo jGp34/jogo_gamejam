@@ -40,6 +40,15 @@ O jogo começa com 3 vidas. No modo **difícil**, os monstros andam duas vezes m
 
 Há 3 espaços para salvar o jogo. Salve pelo menu de pausa e retome a partida com **Continuar** no menu principal.
 
+## Fases
+
+| | |
+| :---: | :---: |
+| ![Fase 2](screenshots/fase2.png) Fase 2 | ![Fase 3](screenshots/fase3.png) Fase 3 |
+| ![Fase 4](screenshots/fase4.png) Fase 4 | ![Fase 5](screenshots/fase5.png) Fase 5 |
+| ![Fase 6](screenshots/fase6.png) Fase 6 | ![Fase 7](screenshots/fase7.png) Fase 7 |
+| ![Fase 8](screenshots/fase8.png) Fase 8 | |
+
 ## Como rodar
 
 É preciso ter o Python 3 instalado.
